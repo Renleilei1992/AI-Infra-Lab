@@ -6,7 +6,7 @@
 
 适合会写程序、刚接触深度学习系统的读者。第一个实验只需要 Python 和 PyTorch，数据现场生成。可以先在 CPU 上跑通，再用 CUDA 验证 GPU 假设。
 
-[第一阶段图解](docs/01-foundations.md) · [环境准备](docs/setup.md) · [完整学习路线](docs/roadmap.md) · [实验记录模板](docs/report.md)
+[第一阶段图解](docs/01-foundations.md) · [NVIDIA 排障案例与 Agent Skill](docs/cases/nvidia/README.md) · [环境准备](docs/setup.md) · [完整学习路线](docs/roadmap.md) · [实验记录模板](docs/report.md)
 
 ## 第一次动手
 

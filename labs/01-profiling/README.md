@@ -46,3 +46,7 @@ python labs/01-profiling/benchmark.py --device cuda --batch-size 1024 --output r
 **验收**　按[模板](../../docs/report.md)记录原始数据，解释一个可能的等待点，给出能推翻解释的观察。没有稳定收益也是有效发现。
 
 延伸阅读 · [减少同步](https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide.html) · [PyTorch Profiler](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html)
+
+## 选做 · 分开验证两项优化
+
+读 [NVIDIA 案例一](../../docs/cases/nvidia/README.md)，再跑[四组对照](../../docs/cases/nvidia/ablation.md)。比较主机重复计数与结果读回，分别评估程序耗时和 Agent 的选择行为。
