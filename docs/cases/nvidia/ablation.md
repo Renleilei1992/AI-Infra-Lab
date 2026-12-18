@@ -6,11 +6,11 @@
 
 ## 实验一 · 固定代码做四组对照
 
-在仓库根目录使用[已安装 PyTorch 的环境](../../setup.md)。每次运行使用新的文件和目录名。CPU 可独立完成流程检查。CUDA 命令需要可用的 NVIDIA 设备。
+按[部署指南](../../setup.md)构建要使用的服务，在仓库根目录执行。每次运行使用新的文件和目录名。CPU 可独立完成流程检查。CUDA 命令需要可用的 NVIDIA 设备。
 
 ```bash
-python labs/01-profiling/ablation.py --device cpu --output runs/ab-cpu.json --trace-dir traces/ab-cpu
-python labs/01-profiling/ablation.py --device cuda --output runs/ab-gpu.json --trace-dir traces/ab-gpu
+docker compose run --rm cpu ablation --output runs/ab-cpu.json --trace-dir traces/ab-cpu
+docker compose run --rm gpu ablation --output runs/ab-gpu.json --trace-dir traces/ab-gpu
 ```
 
 每步输入是最多 24 行、每行 128 个 FP32 元素的张量。有效行数根据 CPU 端长度数组计算，交替为 24 和 16。每层对有效行加 0.125，最后求和记录标量。没有请求调度或模型权重。代码只模拟主机计数与标量返回，不复现完整 TensorRT-LLM。
@@ -33,12 +33,12 @@ python labs/01-profiling/ablation.py --device cuda --output runs/ab-gpu.json --t
 **控制变量练习**　把层数改成 1。此时 A 的两条路径都只计算一次主机计数。若此时仍有大幅差异，先检查噪声、执行顺序与测量代码。
 
 ```bash
-python labs/01-profiling/ablation.py --device cpu --layers 1 --output runs/ab-one-layer.json
+docker compose run --rm cpu ablation --layers 1 --output runs/ab-one-layer.json
 ```
 
 ### 已运行的示范 · CPU 自检
 
-Python 3.12.16、PyTorch 2.16.0+cpu、单线程，使用上述第一条命令。所有组每步标量均与 base 完全一致。下表将 JSON 时间乘以 1000，单位为微秒/步，四舍五入至两位小数。
+历史自检使用 Python 3.12.16、PyTorch 2.16.0+cpu、单线程，实验参数与上面 CPU 命令相同。当前容器使用 PyTorch 2.10.0，复测请另记版本与结果，勿直接归因为硬件差异。所有组每步标量均与 base 完全一致。下表将 JSON 时间乘以 1000，单位为微秒/步，四舍五入至两位小数。
 
 | 轮次 | base | A | B | AB |
 | ---: | ---: | ---: | ---: | ---: |

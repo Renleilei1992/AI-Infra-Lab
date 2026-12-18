@@ -26,3 +26,15 @@ checkpoints/
 .env
 .env.*
 personal/local/
+
+# Local model assets and tool caches
+.cache/
+models/
+weights/
+datasets/
+*.ckpt
+*.onnx
+*.gguf
+*.engine
+*.plan
+*.cubin

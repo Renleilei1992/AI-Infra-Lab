@@ -4,6 +4,8 @@
 
 先把问题缩小到“把一个结果交给 Python”。本课分三次完成。第一次读懂数据在哪里，第二次看谁在等谁，第三次用一次对照实验决定能给出什么结论。
 
+先完成[容器验收](setup.md)。文中的独立 Python 片段可在容器内运行，宿主命令从仓库根目录执行。只构建了 cpu 服务时，将下文的 gpu 服务名改为 cpu。
+
 ## 1　内存里的六个数
 
 把张量（Tensor）想成**一段存储和一套寻址规则**。在下面的稠密张量例子里，同一段存储可以被不同形状的视图使用。用 C++ 表达二维寻址会很直观。
@@ -39,7 +41,7 @@ print(y[1, 0], z[1, 0])  # 两处都是 1
 **先算再跑。** y[1,0] 的偏移是 1×1 + 0×3 = 1，z[1,0] 的偏移是 1×2 + 0×1 = 2。它们相对各自存储起点的字节偏移是 4 和 8。转置改变了索引解释方式。这里的连续化分配了新存储并按逻辑顺序复制。对本来就连续的输入调用 contiguous() 可以直接返回原张量。
 
 ```bash
-python labs/01-profiling/layout.py
+docker compose run --rm gpu layout
 ```
 
 打开[寻址实验源码](../labs/01-profiling/layout.py)，预测最后一行。将 y[1,0] 改成 99 后，x[0,1] 和 z[1,0] 各是多少？再看切片 x[:,1:] 的首元素，为什么它的 offset 是 1？如果自己写的 kernel 只按行优先公式 i×列数+j 读取 y，会把哪个数当成 y[1,0]？
@@ -105,11 +107,11 @@ if torch.cuda.is_available():
 
 ## 3　用证据回复性能工单
 
-先完成[环境准备](setup.md)。在仓库根目录执行以下命令。没有 CUDA 时将设备和文件名中的 cuda 换成 cpu，结论只覆盖 CPU 路径。
+先完成[环境准备](setup.md)。在仓库根目录执行以下命令。没有 CUDA 时将服务名 gpu 和文件名中的 cuda 都换成 cpu，结论只覆盖 CPU 路径。
 
 ```bash
-python labs/01-profiling/benchmark.py --device cuda --output runs/cuda-b128.json --trace
-python labs/01-profiling/benchmark.py --device cuda --batch-size 1024 --output runs/cuda-b1024.json
+docker compose run --rm gpu benchmark --output runs/cuda-b128.json --trace
+docker compose run --rm gpu benchmark --batch-size 1024 --output runs/cuda-b1024.json
 ```
 
 [实验说明](../labs/01-profiling/README.md)给出了测量细节。先比较同一批大小内的两种策略，再看扩大批大小后趋势是否改变。每次重跑请用新文件名。
@@ -122,7 +124,7 @@ python labs/01-profiling/benchmark.py --device cuda --batch-size 1024 --output r
 <details>
 <summary>看看一份 CPU 自检记录，练习拒绝过强的结论</summary>
 
-Python 3.12.16，PyTorch 2.16.0+cpu，单线程，FP32，batch 128，种子 17，每策略预热 20 步，五对各 80 步。数值检查通过。单位为 ms/step。
+以下是历史自检记录，复测时另记当前容器版本。Python 3.12.16，PyTorch 2.16.0+cpu，单线程，FP32，batch 128，种子 17，每策略预热 20 步，五对各 80 步。数值检查通过。单位为 ms/step。
 
 | 策略 | 轮 1 | 轮 2 | 轮 3 | 轮 4 | 轮 5 | 中位数 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

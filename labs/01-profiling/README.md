@@ -25,11 +25,11 @@ B 是批大小。脚本重复使用同一批合成数据，方便比较执行过
 - **each** 每步调用 `loss.item()`，Python 马上拿到数值。CUDA 上若结果尚未就绪，主机需要等待。
 - **deferred** 每步保留 `loss.detach()`，最后统一 `stack` 并拷回。这样会额外持有标量并付出合并开销，长任务可以尝试每 K 步收集一次。
 
-在仓库根目录运行。没有 CUDA 时换为 `--device cpu`，输出文件名也改用 cpu。重复实验时换文件名以保留原始数据。
+在仓库根目录运行。没有 CUDA 时用已构建的 `cpu` 服务替换 `gpu`，输出文件名也改用 cpu。重复实验时换文件名以保留原始数据。
 
 ```bash
-python labs/01-profiling/benchmark.py --device cuda --output runs/cuda-b128.json --trace
-python labs/01-profiling/benchmark.py --device cuda --batch-size 1024 --output runs/cuda-b1024.json
+docker compose run --rm gpu benchmark --output runs/cuda-b128.json --trace
+docker compose run --rm gpu benchmark --batch-size 1024 --output runs/cuda-b1024.json
 ```
 
 每个策略预热 20 步。随后测 5 对，每轮 80 步，先后顺序交替。每轮恢复相同权重，使用无动量 SGD。CUDA 计时前后等待设备完成，计时包含策略自身的收集工作。每对都检查完整 loss 序列，JSON 保存所有轮次的时间及最后一对的 loss。
