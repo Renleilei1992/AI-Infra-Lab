@@ -1,6 +1,6 @@
 # 01 · 训练循环为什么会等一个数字
 
-[环境准备](../../docs/setup.md) · [脚本](benchmark.py) · [下一课](../02-bias-relu/README.md)
+[图解导学](../../docs/01-foundations.md) · [环境准备](../../docs/setup.md) · [脚本](benchmark.py) · [下一课](../02-bias-relu/README.md)
 
 **问题**　假如训练期间需要保存每一步的 loss，但只在最后看曲线，什么时候把它取回 Python 更合适？
 

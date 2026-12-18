@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 391" width="960" height="391" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect width="960" height="391" rx="18" fill="#F3F6F9"/>
+<text x="166" y="43" font-size="24" font-weight="700" text-anchor="middle" fill="#142E40">x</text>
+<text x="166" y="77" font-size="19" font-weight="500" text-anchor="middle" fill="#526679">2 × 3   ·   stride (3, 1)</text>
+<rect x="64" y="125" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="95" y="155" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">0</text>
+<rect x="132" y="125" width="62" height="44" rx="6" fill="#00796F"/>
+<text x="163" y="155" font-size="23" font-weight="700" text-anchor="middle" fill="white">1</text>
+<rect x="200" y="125" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="231" y="155" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">2</text>
+<rect x="64" y="175" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="95" y="205" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">3</text>
+<rect x="132" y="175" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="163" y="205" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">4</text>
+<rect x="200" y="175" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="231" y="205" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">5</text>
+<text x="166" y="287" font-size="18" font-weight="600" text-anchor="middle" fill="#00796F">共享存储 A   ·   元素偏移 1</text>
+<rect x="33" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="53" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">0</text>
+<rect x="77" y="311" width="40" height="43" rx="6" fill="#00796F"/>
+<text x="97" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="white">1</text>
+<rect x="121" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="141" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">2</text>
+<rect x="165" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="185" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">3</text>
+<rect x="209" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="229" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">4</text>
+<rect x="253" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="273" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">5</text>
+<text x="480" y="43" font-size="24" font-weight="700" text-anchor="middle" fill="#142E40">y = x.T</text>
+<text x="480" y="77" font-size="19" font-weight="500" text-anchor="middle" fill="#526679">3 × 2   ·   stride (1, 3)</text>
+<rect x="412" y="100" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="443" y="130" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">0</text>
+<rect x="480" y="100" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="511" y="130" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">3</text>
+<rect x="412" y="150" width="62" height="44" rx="6" fill="#00796F"/>
+<text x="443" y="180" font-size="23" font-weight="700" text-anchor="middle" fill="white">1</text>
+<rect x="480" y="150" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="511" y="180" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">4</text>
+<rect x="412" y="200" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="443" y="230" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">2</text>
+<rect x="480" y="200" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="511" y="230" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">5</text>
+<text x="480" y="287" font-size="18" font-weight="600" text-anchor="middle" fill="#00796F">共享存储 A   ·   元素偏移 1</text>
+<rect x="347" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="367" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">0</text>
+<rect x="391" y="311" width="40" height="43" rx="6" fill="#00796F"/>
+<text x="411" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="white">1</text>
+<rect x="435" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="455" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">2</text>
+<rect x="479" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="499" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">3</text>
+<rect x="523" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="543" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">4</text>
+<rect x="567" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="587" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">5</text>
+<text x="794" y="43" font-size="24" font-weight="700" text-anchor="middle" fill="#142E40">z = y.contiguous()</text>
+<text x="794" y="77" font-size="19" font-weight="500" text-anchor="middle" fill="#526679">3 × 2   ·   stride (2, 1)</text>
+<rect x="726" y="100" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="757" y="130" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">0</text>
+<rect x="794" y="100" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="825" y="130" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">3</text>
+<rect x="726" y="150" width="62" height="44" rx="6" fill="#3157AD"/>
+<text x="757" y="180" font-size="23" font-weight="700" text-anchor="middle" fill="white">1</text>
+<rect x="794" y="150" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="825" y="180" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">4</text>
+<rect x="726" y="200" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="757" y="230" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">2</text>
+<rect x="794" y="200" width="62" height="44" rx="6" fill="#DFE7EF"/>
+<text x="825" y="230" font-size="23" font-weight="700" text-anchor="middle" fill="#142E40">5</text>
+<text x="794" y="287" font-size="18" font-weight="600" text-anchor="middle" fill="#3157AD">独立存储 B   ·   元素偏移 2</text>
+<rect x="661" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="681" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">0</text>
+<rect x="705" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="725" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">3</text>
+<rect x="749" y="311" width="40" height="43" rx="6" fill="#3157AD"/>
+<text x="769" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="white">1</text>
+<rect x="793" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="813" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">4</text>
+<rect x="837" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="857" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">2</text>
+<rect x="881" y="311" width="40" height="43" rx="6" fill="#DFE7EF"/>
+<text x="901" y="340" font-size="21" font-weight="700" text-anchor="middle" fill="#142E40">5</text>
+</svg>
